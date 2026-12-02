@@ -22,7 +22,10 @@ test('all approved articles retain their body copy and one H1',()=>{
     const section=source.slice(start+anchor.length,end);
     const heading=section.match(/^# (.+)$/m)?.[0];
     assert.ok(heading,`article ${number} title`);
-    assert.equal(body,section.slice(section.indexOf(heading)).trim(),`article ${number} copy`);
+    // Article 12 retains the approved copy with new grouping, a quote, and an estimate button.
+    const estimateCta='<div class="blog-estimate-cta"><a class="button" href="#estimate">Get a Water Heater Estimate <span aria-hidden="true">↓</span></a></div>';
+    const normalizeCopy=text=>number===12?text.replace(estimateCta,'').replace(/^> ?/gm,'').replace(/\s+/g,' ').trim():text;
+    assert.equal(normalizeCopy(body),normalizeCopy(section.slice(section.indexOf(heading)).trim()),`article ${number} copy`);
     assert.equal((body.match(/^# /gm)??[]).length,1,`article ${number} H1`);
   }
   assert.equal(approvedCount,13);
