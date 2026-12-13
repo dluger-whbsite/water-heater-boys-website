@@ -314,17 +314,15 @@ If you are still interested in making the switch, we will look at your home, exp
 # Article #12
 ## Replace existing: “Why Choosing a Professional Water Heater Over Big Box Stores Saves You Money”
 
-# Should You Buy a Water Heater From a Big-Box Store or From Your Plumber?
+# Will buying your own water heater actually save you money?
 
-We get this question fairly often:
+**In most cases, probably not.**
 
-**“Wouldn’t it be cheaper if I buy the water heater myself from Home Depot or Lowe’s and just pay you to install it?”**
+It’s easy to assume that buying a water heater yourself and hiring a plumber to install it will save you money. However, professional plumbers have access to wholesale pricing that homeowners typically don't, often allowing them to purchase higher-quality, professional-grade water heaters for less than you would pay for a comparable unit at a big-box store.
 
-Sometimes it can save money upfront.
+By the time everything is installed, you're often paying about the same amount, but potentially getting a lower-quality water heater with less warranty support.
 
-But there are two things homeowners should understand before doing it: the equipment may not be built to the same specification as the models plumbers normally buy through professional supply houses, and if something goes wrong with the heater itself, you become responsible for dealing with the retailer or manufacturer.
-
-That can make a seemingly simple way to save money much more complicated.
+**The real question isn't just how much you're paying. It's what you're getting for your money.**
 
 ## Big-box and professional-distribution heaters are not always the same
 
