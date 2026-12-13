@@ -13,10 +13,10 @@ export default function Home({jobs}:{jobs:Job[]}){return <>
   <a className="buying-guide" href="/post/why-choosing-a-professional-water-heater-over-big-box-stores-saves-you-money/">
     <div>
       <span className="buying-guide-label">BEFORE YOU BUY</span>
-      <h2>Home Depot, Lowe’s or a local plumber?</h2>
-      <p>Compare cost, equipment and warranty support.</p>
+      <h2>Will buying my own water heater actually save me money?</h2>
+      <p>See how buying from a big-box store compares to having a professional plumber supply and install your water heater.</p>
     </div>
-    <span className="buying-guide-link">Read the comparison →</span>
+    <span className="buying-guide-link">Compare your options →</span>
   </a>
 </div>
 <div className="trust"><div className="wrap"><span><ShieldCheck/>Licensed & insured</span><span><Check/>Upfront quotes</span><span><Wrench/>Installation & replacement</span><span><Phone/>Talk to a real person</span></div></div>
