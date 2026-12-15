@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en">
-<head>
+<head><script src="/scripts/privacy.js"></script>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="robots" content="noindex,nofollow"><meta name="description" content="50-gallon gas water heater replacement for qualifying Tri-Valley homes, installed for $1,950 by Water Heater Boys.">
 <meta name="campaign-source" content="nextdoor-ads">
@@ -38,6 +38,7 @@
 <script>
 (() => {
   // Keep local previews out of production Analytics.
+  if (!window.whbMeasure?.()) return;
   if (!['waterheaterboys.com', 'www.waterheaterboys.com'].includes(location.hostname)) return;
   window.dataLayer = window.dataLayer || [];
   window.gtag = window.gtag || function () { window.dataLayer.push(arguments); };

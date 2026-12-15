@@ -1,6 +1,7 @@
 /* Capture only campaign metadata; never form answers or customer details. */
 (() => {
   if (!['waterheaterboys.com', 'www.waterheaterboys.com'].includes(location.hostname)) return;
+  if (window.whbMeasure && !window.whbMeasure()) return;
   const measurementId = 'G-JLE3QE7HQ4';
   const keys = ['utm_source', 'utm_medium', 'utm_campaign', 'utm_term', 'utm_content', 'gclid', 'gbraid', 'wbraid', 'fbclid'];
   const query = new URLSearchParams(location.search);
