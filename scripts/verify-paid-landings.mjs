@@ -23,3 +23,9 @@ for(const city of ['san-mateo','danville']){
  assert.ok(!h.includes('Preview ·')&&!h.includes('<form'),slug+': preview or mock form');
 }
 console.log('Both city landing-page checks passed.');
+const triValley=readFileSync(resolve(root,'tri-valley-water-heater-replacement','index.html'),'utf8');
+const hub='d4758da6-69c1-4a9c-9551-742eb7fb7b7c-5447646';
+for(const marker of [`id="${hub}"`,`clienthub_id="${hub}"`,'form_id=5447646"','/scripts/jobber-landing-form.js','/scripts/landing-attribution.js']){
+ assert.ok(triValley.includes(marker),'Tri-Valley missing '+marker);
+}
+assert.doesNotMatch(triValley,/5326861|2079447/);
