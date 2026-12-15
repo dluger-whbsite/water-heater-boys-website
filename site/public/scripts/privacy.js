@@ -1,13 +1,12 @@
 (() => {
   const key = 'whb-measurement';
-  const tri = location.pathname.replace(/\/$/, '') === '/tri-valley-water-heater-replacement';
   function choice() {
     if (navigator.globalPrivacyControl || navigator.doNotTrack === '1') return 'blocked';
     try { return localStorage.getItem(key); } catch { return 'blocked'; }
   }
   function allowed() {
     const value = choice();
-    return value === 'yes' || (!tri && value === null);
+    return value === 'yes' || value === null;
   }
   window.whbMeasure = allowed;
   if (!allowed()) {
@@ -25,7 +24,7 @@
       const blocked = choice() === 'blocked';
       status.textContent = blocked ? 'Optional measurement is off because of your browser settings.' :
         choice() === 'no' ? 'Optional measurement is off.' :
-        choice() === 'yes' ? 'Optional measurement is allowed.' : 'You can change this choice at any time.';
+        choice() === 'yes' ? 'Optional measurement is allowed.' : 'Optional measurement is on by default.';
       panel.querySelectorAll('button').forEach(button => button.disabled = blocked);
     };
     update();
@@ -35,8 +34,7 @@
       try { localStorage.setItem(key,value); }
       catch { status.textContent = 'Unable to save. Please block cookies in your browser.'; return; }
       update();
-      if (tri || value === 'no') location.reload();
+      if (value === 'no') location.reload();
     });
-    if (tri && choice()) panel.hidden = true;
   });
 })();
