@@ -29,3 +29,8 @@ for(const marker of [`id="${hub}"`,`clienthub_id="${hub}"`,'form_id=5447646"','/
  assert.ok(triValley.includes(marker),'Tri-Valley missing '+marker);
 }
 assert.doesNotMatch(triValley,/5326861|2079447/);
+const googlePage=readFileSync(resolve(root,'tri-valley-google','index.html'),'utf8');
+for(const marker of [hub.replace('5447646','5455362'),'form_id=5455362"', '/scripts/privacy.js','noindex,nofollow','tel:+19252084626','/tri-valley-google/','/scripts/jobber-landing-form.js']){
+ assert.ok(googlePage.includes(marker),'Tri-Valley Google missing '+marker);
+}
+assert.ok(!googlePage.includes('5447646') && !triValley.includes('5455362'),'Tri-Valley forms must remain separate');
