@@ -936,43 +936,67 @@ It is to avoid making an expensive decision under emergency conditions.
 # Article #8
 ## Replace existing: “Water Heater Replacement Cost in the Bay Area”
 
-# What Affects Water Heater Replacement Cost in the Bay Area?
+# How much does it cost to replace a water heater in the Bay Area?
 
-> **Replacing a standard gas tank water heater in the Bay Area? Our planning range is $1,700–$3,000 or more, installed.** A similar-size tank in the same location usually falls toward the lower end. A change in fuel type, difficult access or repairs to the existing installation can raise the total.
+At Water Heater Boys, a standard **40-gallon gas water heater replacement starts at $1,875 installed**. A **50-gallon starts at $1,975**. Both prices include the new heater, installation, removal of your old tank and tax.
 
-## How much should you budget?
+## Water heater installation prices
 
-Use these ranges from Water Heater Boys as a starting point when comparing systems. Your written estimate will reflect the model you choose and the work your home needs.
-
-| Water heater type | Typical installed range |
+| Water heater | Installed price |
 | --- | ---: |
-| Standard gas tank water heater | $1,700–$3,000+ |
-| Hybrid heat pump water heater | $4,000–$7,000+ |
-| Gas tankless water heater | $3,500–$6,000+ |
+| 40-gallon gas tank | $1,875+ |
+| 50-gallon gas tank | $1,975+ |
+| 75-gallon gas tank | $3,200+ |
+| Gas tankless | $3,500–$6,000+ |
+| Hybrid heat pump | $4,000–$7,000+ |
 
-## What does a standard gas tank replacement include?
+The gas tank prices are starting prices for a standard replacement in the same location. The tankless and heat pump ranges are starting points for planning. Your estimate will reflect the work your home needs.
 
-Our standard tank replacement price includes the new heater, water supply lines, gas line and shutoff valve, drain pan, sediment trap, removal of the old heater, and tax. When comparing two quotes, check whether the permit fee is included or listed separately.
+**Is it worth changing sizes?** Going from 40 to 50 gallons adds $100 to the base price. The jump from 50 to 75 gallons is $1,225. If you have a 75 now and fewer people at home, a 50 could save you a considerable amount at replacement time.
 
-An open garage with the heater at ground level is usually straightforward. Stairs or an attic add labor because the crew has to move both tanks safely. Damaged venting, an expansion tank or work on a recirculation system can also change the price. Ask which items apply to your installation and what each one adds.
+[Find the right gas tank size for your household](/post/what-size-water-heater-do-i-need/)
+
+## What’s included in a standard gas tank replacement?
+
+- New gas water heater and installation
+- Water supply lines, gas line and gas shutoff valve
+- Drain pan and sediment trap
+- Bonding wire (if missing)
+- Removal and haul away of your old water heater
+- Tax
+
+## Is haul away included?
+
+Yes. We remove your old water heater and haul it away at no extra charge as part of a standard replacement.
+
+## Why can two plumbers quote different prices for the same water heater?
+
+Imagine getting two estimates for the same 50-gallon heater. One company sends a plumber out in a van stocked for the installation. If you accept the price, they may be able to start right away. That’s convenient, but the company has to cover the cost of sending a crew to your home, even when you decide to get another quote.
+
+At Water Heater Boys, **a local manager can usually price a straightforward replacement from a few photos.** That saves a separate trip and helps us keep our installation prices down.
+
+It also gives you time to ask questions. Would a 40-gallon tank still work for your family? Why does one estimate include a vent repair? Your local manager can walk you through the options and explain the price before you decide whether to schedule the installation.
 
 <div class="blog-estimate-cta"><a class="button" href="#estimate">Get a Water Heater Estimate <span aria-hidden="true">↓</span></a></div>
 
-## Why does switching to tankless or a heat pump cost more?
+## What can change the price?
 
-A gas tankless conversion may require changes to the gas supply, venting and condensate drainage. For a heat pump water heater, we check the electrical supply, room for airflow and where condensate can drain. These details vary from home to home, so we generally visit before giving a firm conversion estimate.
+Replacing a tank in an open, ground-level garage is usually straightforward. Carrying one up stairs or working in a tight attic can take longer. Vent repairs, an expansion tank or changes to a recirculation system can also affect the total. We price that work individually.
 
-## How do you compare two estimates?
+Your estimate also lists two options that add to the total only if you choose them.
 
-Start with the model number and tank size. Then compare the connections, venting, permit, disposal and tax line by line. If one quote includes vent repairs and the other leaves them out, ask both companies for a total covering the same work. If the equipment and installation scope match, the difference may come down to labor rates and overhead.
+- Replace the existing water shutoff valve. The new gas shutoff valve is already included in the standard installation.
+- Extend the warranty on your new Bradford White water heater.
 
-## Do the Bay Area rules mean you need to replace a working heater?
+When comparing estimates, look at the total installed price for the same model and the same work, including removal of your old tank.
 
-You can keep using a working gas heater. On November 4, 2026, the Bay Area Air District moved the zero-NOx deadline for most new residential gas tank models to January 1, 2028. Different timelines and exemptions apply to some homes and equipment. If a quote includes electrical work for a conversion, confirm which requirements apply to your property before budgeting for the upgrade. [Read the Air District’s decision](https://www.baaqmd.gov/News-and-Events/Page-Resources/2026-News/110426-Water-Heater-Rule).
+## Why can switching to tankless or a heat pump cost more?
 
-## What should you send for an estimate?
+Switching to a gas tankless heater can involve changes to the gas line, venting or drainage. For a heat pump, we look at electrical capacity, airflow and drainage. We generally visit the home before giving a firm price for a conversion.
 
-For a like-for-like tank replacement, we can often discuss pricing by phone or text. Send your city, a clear photo of the model label, and a wider photo showing the heater, connections and venting. Let us know if stairs or tight access are involved. For a relocation or conversion, we’ll use those details to plan a site visit.
+## How do I get an estimate from photos?
+
+Send us your city and two photos. One should show the model label clearly. For the other, step back far enough to show the whole heater, the pipes above it and the surrounding space. Let us know if there are stairs or a tight spot along the way.
 
 [Request an estimate](#estimate) or call Water Heater Boys at (650) 844-2305.
 
