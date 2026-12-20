@@ -1,5 +1,6 @@
 ---
 import Layout from '../../layouts/ServiceLayout.astro';
+import DanvillePage from '../../components/DanvillePage.astro';
 import JobFeed from '../../components/JobFeed.astro';
 import {loadJobs} from '../../lib/jobs';
 import {publishedJobs} from '../../lib/feeds.mjs';
@@ -10,6 +11,7 @@ export function getStaticPaths() {
 }
 
 const {area} = Astro.props as {area: ServiceArea};
+const isDanville = area.slug === 'danville';
 const jobs = publishedJobs(await loadJobs()).filter((job) => area.jobCities.includes(job.city));
 const services = [
   {title:'Gas tank water heaters',url:'/services/gas-tank-water-heaters/',copy:'Replacement and installation with the tank, venting, gas supply, and safety details assessed.'},
@@ -18,7 +20,7 @@ const services = [
   {title:'Plumbing services',url:'/services/plumbing/',copy:'Help with fixtures, drains, repiping, bathroom plumbing, gas lines, and safety shut-offs.'},
 ];
 ---
-<Layout
+{isDanville ? <DanvillePage jobs={jobs} area={area} /> : <Layout
   title={`${area.city} Plumber & Water Heaters`}
   description={`Water Heater Boys provides water heater installation and plumbing services in ${area.city}, ${area.county}. See completed local work and request service.`}
   cityServiceArea={area}
@@ -32,7 +34,7 @@ const services = [
   <section class="section included-section portfolio" id="local-work"><div class="wrap"><div class="section-heading"><div><p class="eyebrow">COMPLETED WORK IN {area.city.toUpperCase()}</p><h2>Real work from<br/>our local portfolio.</h2></div><p>A selection of completed work<br/>from homes in {area.city}.</p></div><JobFeed jobs={jobs} empty={`We have not added a ${area.city} job to this portfolio yet. Ask our team about recent work near you.`}/>{jobs.length>6&&<div class="portfolio-more"><button type="button" class="button" id="more-city-jobs">Show more installations ↓</button></div>}</div></section>
 
   <section class="section wrap service-intro"><div><p class="eyebrow">SERVING {area.region.toUpperCase()}</p><h2>Not just one<br/>kind of job.</h2></div><div><p>We work on gas tank, tankless, and hybrid heat pump water heaters, along with plumbing repairs and planned improvements throughout {area.city} and {area.region}.</p><p>Every property is different. We assess the existing setup, explain the recommended work, and provide a quote before the job moves forward.</p><p class="other-options"><a href="/service-areas/">See our full service area</a> or contact us to discuss the work and scheduling for your address.</p></div></section>
-</Layout>
+</Layout>}
 
 <script>
   const cards=Array.from(document.querySelectorAll<HTMLElement>('#local-work .job'));

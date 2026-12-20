@@ -1,0 +1,14 @@
+.whb-job-price {
+  display: inline-flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: .45rem;
+  margin-top: 12px;
+  padding: 6px 12px;
+  border-left: 3px solid #ffcd40;
+  background: #fff7dd;
+  color: #243347;
+  font: 600 14px/1.4 Arial, sans-serif;
+}
+.whb-job-price strong { font-size: 18px; font-weight: 800; }
+.whb-job-price small {flex-basis:100%; font-size:13px;}
