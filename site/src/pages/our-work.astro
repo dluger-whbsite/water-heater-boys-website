@@ -2,7 +2,6 @@
 import ServiceLayout from '../layouts/ServiceLayout.astro';
 import {loadJobs} from '../lib/jobs';
 import {publishedJobs} from '../lib/feeds.mjs';
-import InstalledPrice from '../components/InstalledPrice';
 import {displayJobTitle} from '../lib/jobDisplay.mjs';
 import '../styles/our-work.css';
 
@@ -52,7 +51,7 @@ const imageUrl=(url:string)=>url.startsWith('https://cdn.sanity.io/')?`${url}?w=
             </div>
             <div class="work-card-copy">
               <p class="eyebrow">{job.city}{job.zip&&<> · {job.zip}</>} · {serviceLabels[job.serviceType]||job.serviceType.replaceAll('-',' ')}</p>
-              <h3>{displayJobTitle(job)}</h3><InstalledPrice job={job}/>
+              <h3>{displayJobTitle(job)}</h3>
               {description&&<p class="work-card-description">{description}</p>}
               <span class="work-card-cta">View this work ↗</span>
             </div>
