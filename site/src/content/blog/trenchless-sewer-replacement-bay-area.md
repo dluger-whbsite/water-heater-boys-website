@@ -35,6 +35,8 @@ In this example, the lawn and walkway between the two openings could stay intact
 
 One useful question to ask while watching the camera footage is whether the pipe has simply cracked or has actually shifted out of place. That distinction can change which repair makes sense.
 
+<div class="blog-estimate-cta"><a class="button" href="#estimate">Request a Sewer Estimate <span aria-hidden="true">↓</span></a></div>
+
 ## When is digging the better option?
 
 **One broken joint under the lawn.** If the rest of the line is healthy, digging down to that one spot and replacing a short section may be all you need.
