@@ -27,6 +27,8 @@ Imagine a sewer camera shows that roots have worked their way into several joint
 
 In this example, the lawn and walkway between the two openings could stay intact. If another drain joins the sewer halfway across the yard, the crew may need to dig there, too.
 
+What if the sewer line runs under your driveway? If the crew can reach the pipe on both sides, they may be able to pull the new line underneath without cutting through the concrete. That can spare you a long patch that may never quite match the rest of the driveway.
+
 ## Pipe bursting vs. pipe lining
 
 **Pipe bursting replaces the old pipe.** It can be a good fit when several sections are badly damaged but the existing route and slope still work. The new pipe can often be the same diameter as the old one.
@@ -55,7 +57,7 @@ That doesn’t mean you’ll be without a working sewer for the entire project. 
 
 ## Who puts the yard back together?
 
-At Water Heater Boys, our own crews can handle the restoration from start to finish. If we need to open up a paver walkway, cut a section of concrete or dig through a planting bed, we can reset the pavers, pour new concrete and restore the landscaping. You won’t have to line up separate contractors to finish the job.
+At Water Heater Boys, our own crews can handle the restoration from start to finish. If we need to open up a paver walkway, cut into a concrete driveway or dig through a planting bed, we can reset the pavers, pour new concrete and restore the landscaping. You won’t have to line up separate contractors to finish the job.
 
 If you’re considering sewer line replacement at your Bay Area home, [call Water Heater Boys at (650) 844-2305](tel:+16508442305). Let us know what’s happening with the line and which parts of your property you’re hoping to preserve. We can talk through where we’d need access and whether pipe bursting makes sense for your home.
 
