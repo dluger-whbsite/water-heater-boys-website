@@ -18,7 +18,8 @@ for(const city of ['san-mateo','danville']){
  assert.ok(h.includes('form_id=5326861')&&!h.includes('2079447'),slug+': wrong Jobber form');
  assert.ok(h.includes('noindex,nofollow'),slug+': must stay out of organic search');
  assert.ok(h.includes('/scripts/jobber-landing-form.js')&&h.includes('/scripts/landing-attribution.js'),slug+': missing attribution');
- assert.ok(h.includes('$50 off 40- and 50-gallon')&&h.includes('$100 off 75-gallon'),slug+': missing winter offers');
+ if(city==='san-mateo') assert.doesNotMatch(h,/winter|discount|limited-time offer|\$(?:50|100) off/i,slug+': seasonal copy must stay removed');
+ else assert.ok(h.includes('$50 off 40- and 50-gallon')&&h.includes('$100 off 75-gallon'),slug+': missing winter offers');
  assert.ok(h.includes('CSLB License #1134458')&&h.includes('Water Heater<br><em>Replacement</em>'),slug+': missing approved header or license');
  assert.ok(!h.includes('Preview ·')&&!h.includes('<form'),slug+': preview or mock form');
 }
